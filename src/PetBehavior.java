@@ -1,2 +1,4 @@
-package PACKAGE_NAME;public interface PetBehavior {
+public interface PetBehavior {
+    void feed();
+    void play();
 }
